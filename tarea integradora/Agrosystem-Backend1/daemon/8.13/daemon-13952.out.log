@@ -1,0 +1,109 @@
+2025-12-02T00:37:36.846-0600 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonMain] Assuming the daemon was started with following jvm opts: [-XX:MaxMetaspaceSize=384m, -XX:+HeapDumpOnOutOfMemoryError, -Xms256m, -Xmx512m, -Dfile.encoding=UTF-8, -Duser.country=MX, -Duser.language=es, -Duser.variant]
+2025-12-02T00:37:36.963-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun3
+2025-12-02T00:37:36.964-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-12-02T00:37:36.964-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:ce81:b1c:bd2c:69e%utun3
+2025-12-02T00:37:36.964-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun2
+2025-12-02T00:37:36.964-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-12-02T00:37:36.965-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:815c:db1e:d2d6:653e%utun2
+2025-12-02T00:37:36.965-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun1
+2025-12-02T00:37:36.965-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-12-02T00:37:36.965-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:d417:f49f:2293:5263%utun1
+2025-12-02T00:37:36.966-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface utun0
+2025-12-02T00:37:36.966-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-12-02T00:37:36.966-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:910a:bd66:400a:2bce%utun0
+2025-12-02T00:37:36.966-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface llw0
+2025-12-02T00:37:36.966-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-12-02T00:37:36.966-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:203a:1ff:fee6:2d62%llw0
+2025-12-02T00:37:36.967-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface awdl0
+2025-12-02T00:37:36.967-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-12-02T00:37:36.967-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:203a:1ff:fee6:2d62%awdl0
+2025-12-02T00:37:36.967-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface en0
+2025-12-02T00:37:36.967-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2025-12-02T00:37:36.968-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /2806:262:3404:9b5:e8c1:c27d:df82:55e1%en0
+2025-12-02T00:37:36.968-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /2806:262:3404:9b5:15e3:a84f:c70e:9544%en0
+2025-12-02T00:37:36.968-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /2806:262:3404:9b5:43f:a9c6:7c92:38eb%en0
+2025-12-02T00:37:36.968-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:106b:3516:1b0a:37a%en0
+2025-12-02T00:37:36.968-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.1.17
+2025-12-02T00:37:36.968-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface lo0
+2025-12-02T00:37:36.969-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? true
+2025-12-02T00:37:36.969-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Ignoring remote address on loopback interface /fe80:0:0:0:0:0:0:1%lo0
+2025-12-02T00:37:36.969-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /0:0:0:0:0:0:0:1%lo0
+2025-12-02T00:37:36.969-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /127.0.0.1
+2025-12-02T00:37:37.015-0600 [INFO] [org.gradle.launcher.daemon.server.Daemon] start() called on daemon - DefaultDaemonContext[uid=1689266b-fd1e-4ad1-9aed-704e98ff0e8c,javaHome=/Users/karlacruz/Library/Java/JavaVirtualMachines/ms-21.0.8/Contents/Home,javaVersion=21,javaVendor=Microsoft,daemonRegistryDir=/Users/karlacruz/Agrosystem-Backend/daemon,pid=13952,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=MX,-Duser.language=es,-Duser.variant]
+2025-12-02T00:37:37.049-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Listening on [6b748d32-43ff-4fa4-affc-d72f611449a9 port:58804, addresses:[localhost/127.0.0.1]].
+2025-12-02T00:37:37.053-0600 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] Daemon starting at: Tue Dec 02 00:37:37 CST 2025, with address: [6b748d32-43ff-4fa4-affc-d72f611449a9 port:58804, addresses:[localhost/127.0.0.1]]
+2025-12-02T00:37:37.054-0600 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertising the daemon address to the clients: [6b748d32-43ff-4fa4-affc-d72f611449a9 port:58804, addresses:[localhost/127.0.0.1]]
+2025-12-02T00:37:37.054-0600 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertised daemon context: DefaultDaemonContext[uid=1689266b-fd1e-4ad1-9aed-704e98ff0e8c,javaHome=/Users/karlacruz/Library/Java/JavaVirtualMachines/ms-21.0.8/Contents/Home,javaVersion=21,javaVendor=Microsoft,daemonRegistryDir=/Users/karlacruz/Agrosystem-Backend/daemon,pid=13952,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=MX,-Duser.language=es,-Duser.variant]
+2025-12-02T00:37:37.055-0600 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Storing daemon address: [6b748d32-43ff-4fa4-affc-d72f611449a9 port:58804, addresses:[localhost/127.0.0.1]], context: DefaultDaemonContext[uid=1689266b-fd1e-4ad1-9aed-704e98ff0e8c,javaHome=/Users/karlacruz/Library/Java/JavaVirtualMachines/ms-21.0.8/Contents/Home,javaVersion=21,javaVendor=Microsoft,daemonRegistryDir=/Users/karlacruz/Agrosystem-Backend/daemon,pid=13952,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=MX,-Duser.language=es,-Duser.variant]
+2025-12-02T00:37:37.061-0600 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2025-12-02T00:37:37.064-0600 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2025-12-02T00:37:37.067-0600 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2025-12-02T00:37:37.067-0600 [LIFECYCLE] [org.gradle.launcher.daemon.server.Daemon] Daemon server started.
+2025-12-02T00:37:37.068-0600 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonStartupCommunication] Completed writing the daemon greeting. Closing streams...
+2025-12-02T00:37:37.074-0600 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:58805 to /127.0.0.1:58804.
+2025-12-02T00:37:37.076-0600 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stopOnExpiration() called on daemon
+2025-12-02T00:37:37.077-0600 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] awaitExpiration() called on daemon
+2025-12-02T00:37:37.077-0600 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2025-12-02T00:37:37.104-0600 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 32: received class org.gradle.launcher.daemon.protocol.Build
+2025-12-02T00:37:37.104-0600 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 32: Received non-IO message from client: Build{id=3757ac2a-7633-4a32-a8d1-3064fc9c4bd3, currentDir=/Users/karlacruz/Agrosystem-Backend}
+2025-12-02T00:37:37.104-0600 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=3757ac2a-7633-4a32-a8d1-3064fc9c4bd3, currentDir=/Users/karlacruz/Agrosystem-Backend}.
+2025-12-02T00:37:37.104-0600 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=3757ac2a-7633-4a32-a8d1-3064fc9c4bd3, currentDir=/Users/karlacruz/Agrosystem-Backend} with connection: socket connection from /127.0.0.1:58804 to /127.0.0.1:58805.
+2025-12-02T00:37:37.107-0600 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=3757ac2a-7633-4a32-a8d1-3064fc9c4bd3, currentDir=/Users/karlacruz/Agrosystem-Backend}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:58804 to /127.0.0.1:58805] after 0.0010333333333333334 minutes of idle
+2025-12-02T00:37:37.107-0600 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [6b748d32-43ff-4fa4-affc-d72f611449a9 port:58804, addresses:[localhost/127.0.0.1]]
+2025-12-02T00:37:37.107-0600 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [6b748d32-43ff-4fa4-affc-d72f611449a9 port:58804, addresses:[localhost/127.0.0.1]]
+2025-12-02T00:37:37.107-0600 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2025-12-02T00:37:37.108-0600 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2025-12-02T00:37:37.108-0600 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2025-12-02T00:37:37.109-0600 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2025-12-02T00:37:37.109-0600 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2025-12-02T00:37:37.109-0600 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=3757ac2a-7633-4a32-a8d1-3064fc9c4bd3, currentDir=/Users/karlacruz/Agrosystem-Backend}. Dispatching build started information...
+2025-12-02T00:37:37.110-0600 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 34: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@1b06a1ad
+2025-12-02T00:37:37.111-0600 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: [PATH, __CFBundleIdentifier, SHELL, OLDPWD, SECURITYSESSIONID, USER, LANG, COMMAND_MODE, LaunchInstanceID, TMPDIR, SSH_AUTH_SOCK, OSLogRateLimit, XPC_FLAGS, __CF_USER_TEXT_ENCODING, LOGNAME, XPC_SERVICE_NAME, HOME]
+2025-12-02T00:37:37.114-0600 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2025-12-02T00:37:37.114-0600 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 13952). The daemon log file: /Users/karlacruz/Agrosystem-Backend/daemon/8.13/daemon-13952.out.log
+2025-12-02T00:37:37.116-0600 [INFO] [org.gradle.launcher.daemon.server.exec.LogAndCheckHealth] Starting build in new daemon [memory: 512 MiB]
+2025-12-02T00:37:37.117-0600 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2025-12-02T00:37:37.118-0600 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=1689266b-fd1e-4ad1-9aed-704e98ff0e8c,javaHome=/Users/karlacruz/Library/Java/JavaVirtualMachines/ms-21.0.8/Contents/Home,javaVersion=21,javaVendor=Microsoft,daemonRegistryDir=/Users/karlacruz/Agrosystem-Backend/daemon,pid=13952,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=384m,-XX:+HeapDumpOnOutOfMemoryError,-Xms256m,-Xmx512m,-Dfile.encoding=UTF-8,-Duser.country=MX,-Duser.language=es,-Duser.variant]
+[main] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+[main] INFO com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@48524010
+[main] INFO com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+✅ Conexión a la base de datos establecida correctamente
+[main] INFO io.javalin.Javalin - Starting Javalin ...
+[main] INFO org.eclipse.jetty.server.Server - jetty-11.0.25; built: 2025-03-13T00:15:57.301Z; git: a2e9fae3ad8320f2a713d4fa29bba356a99d1295; jvm 21.0.8+9-LTS
+[main] INFO org.eclipse.jetty.server.session.DefaultSessionIdManager - Session workerName=node0
+[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Started o.e.j.s.ServletContextHandler@1a20270e{/,null,AVAILABLE}
+[main] INFO org.eclipse.jetty.server.AbstractConnector - Started ServerConnector@4c012563{HTTP/1.1, (http/1.1)}{0.0.0.0:7001}
+[main] INFO org.eclipse.jetty.server.Server - Started Server@14fa86ae{STARTING}[11.0.25,sto=0] @1571ms
+[main] INFO io.javalin.Javalin - 
+       __                  ___           _____
+      / /___ __   ______ _/ (_)___      / ___/
+ __  / / __ `/ | / / __ `/ / / __ \    / __ \
+/ /_/ / /_/ /| |/ / /_/ / / / / / /   / /_/ /
+\____/\__,_/ |___/\__,_/_/_/_/ /_/    \____/
+
+       https://javalin.io/documentation
+
+[main] INFO io.javalin.Javalin - Javalin started in 160ms \o/
+[main] INFO io.javalin.Javalin - Listening on http://localhost:7001/
+[main] INFO io.javalin.Javalin - You are running Javalin 6.7.0 (released June 22, 2025. Your Javalin version is 162 days old. Consider checking for a newer version.).
+🚀 Servidor iniciado en: http://localhost:7000
+📡 API lista para recibir peticiones
+🗄️  Conectado a MySQL
+🔐 Sistema JWT activado
+================================
+✅ Todas las rutas registradas exitosamente
+================================
+Endpoints disponibles:
+  POST   http://localhost:7000/login (público)
+  GET    http://localhost:7000/test (público)
+  GET    http://localhost:7000/usuarios (protegido)
+  GET    http://localhost:7000/animales (protegido)
+  GET    http://localhost:7000/rol (protegido)
+GET http://localhost:7000/estadisticas/animales
+================================
+Para acceder a rutas protegidas:
+  Authorization: Bearer <token>
+  Id-Usuario: <id>
+================================
+Daemon registry /Users/karlacruz/Agrosystem-Backend/daemon became unreadable. Expiring daemon.
+Daemon will be stopped at the end of the build after the daemon registry became unreadable

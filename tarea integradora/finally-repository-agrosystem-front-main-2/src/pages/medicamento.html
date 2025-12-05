@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../img/logo.png">
+  
+  <link rel="stylesheet" href="../css/medicamento.css">
+  
+  <title>Medicamento</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/modales.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <img src="../img/logo.png" alt="Logo Agrosystem">
+      <span class="nombre">AGROSYSTEM</span>
+    </div>
+  </header>
+
+  <div class="contenedor-principal">
+    <aside class="sidebar" id="sidebar">
+      <button class="btn-dashboard" onclick="irHome()">
+        <i class="fas fa-home"></i>
+        <span>Inicio</span>
+      </button>
+      <button class="menu-btn"><i class="fas fa-cow"></i> <span>Animal</span></button>
+      <button class="menu-btn activo"><i class="fas fa-pills"></i> <span>Medicamento</span></button>
+      <button class="menu-btn"><i class="fas fa-file-alt"></i> <span>Tarjeta de salud</span></button>
+      <button class="menu-btn"><i class="fas fa-notes-medical"></i> <span>Reporte médico</span></button>
+      <button class="menu-btn"><i class="fas fa-syringe"></i> <span>Tratamiento</span></button>
+      <button class="menu-btn"><i class="fas fa-shield-virus"></i> <span>Enfermedad</span></button>
+    </aside>
+
+    <main class="contenido">
+      <div class="buscador-agregar">
+        <div class="buscador">
+          <input type="text" placeholder="Buscar">
+          <button>🔍</button>
+        </div>
+        <button class="btn-agregar">Agregar Medicamento ➕</button>
+      </div>
+
+      <div class="tabla-medicamentos"></div>
+    </main>
+  </div>
+
+  <div id="modalMedicamento" class="modal">
+    <div class="modal-contenido">
+      <h2>Agregar Medicamento</h2>
+
+      <label>Nombre:</label>
+      <input type="text" id="nombre">
+
+      <label>Forma Farmacéutica:</label>
+      <select id="formaFarmaceutica">
+        <option value="">Seleccionar...</option>
+        <option value="Solución">Solución</option>
+        <option value="Suspensión">Suspensión</option>
+        <option value="Emulsión">Emulsión</option>
+        <option value="Polvo">Polvo</option>
+        <option value="Tableta">Tableta</option>
+        <option value="otro">Otro</option>
+      </select>
+      <input type="text" id="formaFarmaceuticaOtro" placeholder="Especificar..." style="display:none; margin-top:5px;">
+
+      <label>Contenido/Concentración:</label>
+      <select id="contenido">
+         <option value="">Seleccionar...</option>
+         <option value="10%">10%</option>
+         <option value="50mg/ml">50mg/ml</option>
+         <option value="otro">Otro</option>
+      </select>
+      <input type="text" id="contenidoOtro" placeholder="Especificar..." style="display:none; margin-top:5px;">
+
+      <h3>Dosis</h3>
+      <label>Valor:</label>
+      <input type="number" id="valorDosis" step="0.01" placeholder="Ej: 1.5">
+
+      <label>Unidad de Dosis:</label>
+      <select id="unidadDosis">
+        <option value="">Seleccionar...</option>
+        <option value="ml/kg de peso">ml/kg de peso</option>
+        <option value="mg/kg de peso">mg/kg de peso</option>
+        <option value="ml/animal">ml/animal</option>
+        <option value="Comprimido/animal">Comprimido/animal</option>
+        <option value="g/tonelada de alimento">g/tonelada de alimento</option>
+      </select>
+
+      <label>Vía de Administración:</label>
+      <select id="via">
+        <option value="">Seleccionar...</option>
+        <option value="Subcutánea (SC)">Subcutánea (SC)</option>
+        <option value="Intramuscular (IM)">Intramuscular (IM)</option>
+        <option value="Intravenosa (IV)">Intravenosa (IV)</option>
+        <option value="Oral (bolo)">Oral (bolo)</option>
+        <option value="Oral (alimento/agua)">Oral (alimento/agua)</option>
+        <option value="Tópica (Pour-on)">Tópica (Pour-on)</option>
+        <option value="Intramamaria">Intramamaria</option>
+        <option value="Intrauterina">Intrauterina</option>
+        <option value="otra">Otra</option>
+      </select>
+      <input type="text" id="viaOtra" placeholder="Especificar otra vía" style="display:none; margin-top:5px;">
+  
+      <label>Composición:</label>
+      <select id="composicion">
+        <option value="">Seleccionar...</option>
+        <optgroup label="Antiparasitarios">
+          <option value="Ivermectina">Ivermectina</option>
+          <option value="Doramectina">Doramectina</option>
+          <option value="Albendazol">Albendazol</option>
+          <option value="Levamisol">Levamisol</option>
+        </optgroup>
+        <optgroup label="Antibióticos">
+          <option value="Oxitetraciclina">Oxitetraciclina</option>
+          <option value="Amoxicilina">Amoxicilina</option>
+          <option value="Ceftiofur">Ceftiofur</option>
+          <option value="Tilosina">Tilosina</option>
+        </optgroup>
+        <optgroup label="Antiinflamatorios">
+          <option value="Flunixin Meglumine">Flunixin Meglumine</option>
+          <option value="Dexametasona">Dexametasona</option>
+        </optgroup>
+        <optgroup label="Suplementos">
+          <option value="Vitaminas A D E">Vitaminas A D E</option>
+          <option value="Calcio">Calcio</option>
+        </optgroup>
+      </select>
+
+      <label>Caducidad:</label>
+      <input type="date" id="caducidad">
+
+      <h3>Frecuencia de Aplicación</h3>
+      <label>Frecuencia:</label>
+      <select id="frecuencia">
+        <option value="">Seleccionar...</option>
+        <option value="Dosis Única">Dosis Única</option>
+        <option value="Cada 24 horas">Cada 24 horas</option>
+        <option value="Cada 12 horas">Cada 12 horas</option>
+        <option value="Repetir a los 7 días">Repetir a los 7 días</option>
+        <option value="Continuo">Continuo</option>
+      </select>
+
+      <label>Duración:</label>
+      <input type="text" id="duracion" placeholder="Ej: 3 días">
+    
+      <label>Indicaciones:</label>
+      <input type="text" id="indicaciones">
+
+      <div class="botones">
+        <button id="btnGuardarMedicamento">Guardar</button>
+        <button id="btnCerrarModal">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modalVisualizarMedicamento" class="modal">
+    <div class="modal-contenido">
+      <h2>Información del Medicamento</h2>
+      <div id="contenidoMedicamento"></div>
+      <div class="botones">
+        <button id="btnCerrarVisualizar">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/sidebar.js" defer></script>
+  <script src="../js/navegacion.js" defer></script>
+  <script src="../js/medicamento.js" defer></script>
+</body>
+</html>

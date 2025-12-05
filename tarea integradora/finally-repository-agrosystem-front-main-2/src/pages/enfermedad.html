@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="../img/logo.png">
+<title>Enfermedades</title>
+<link rel="stylesheet" href="../css/enfermedad.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	<link rel="stylesheet" href="../css/modales.css">
+</head>
+<body>
+<header class="header">
+    <div class="logo">
+      <img src="../img/logo.png" alt="Logo Agrosystem">
+      <span class="nombre">AGROSYSTEM</span>
+    </div>
+  </header>
+
+<div class="contenedor-principal">
+<aside class="sidebar" id="sidebar">
+  <button class="btn-dashboard" onclick="irHome()">
+    <i class="fas fa-home"></i>
+    <span>Inicio</span>
+  </button>
+  <button class="menu-btn"><i class="fas fa-cow"></i> <span>Animal</span></button>
+  <button class="menu-btn"><i class="fas fa-pills"></i> <span>Medicamento</span></button>
+  <button class="menu-btn"><i class="fas fa-file-alt"></i> <span>Tarjeta de salud</span></button>
+  <button class="menu-btn"><i class="fas fa-notes-medical"></i> <span>Reporte médico</span></button>
+  <button class="menu-btn"><i class="fas fa-syringe"></i> <span>Tratamiento</span></button>
+  <button class="menu-btn activo"><i class="fas fa-shield-virus"></i> <span>Enfermedad</span></button>
+  
+</aside>
+
+<main class="contenido">
+<div class="buscador-agregar">
+<div class="buscador">
+<input type="text" placeholder="Buscar" id="buscadorEnfermedades">
+<button >🔍</button>
+</div>
+<button class="btn-agregar">Agregar Enfermedad ➕</button>
+</div>
+<div class="tabla-animales"></div>
+</main>
+</div>
+
+<div id="modalAgregarEnfermedad" class="modal">
+<div class="modal-contenido">
+<h2>Agregar Enfermedad</h2>
+
+<label>Nombre:</label>
+<input type="text" id="nombre">
+
+<h3>Tipo de Enfermedad</h3>
+<label>Tipo:</label>
+<select id="tipo">
+<option value="">Seleccionar...</option>
+<option value="Viral">Viral</option>
+<option value="Bacteriana">Bacteriana</option>
+<option value="Parasitaria (Interna)">Parasitaria (Interna)</option>
+<option value="Parasitaria (Externa)">Parasitaria (Externa)</option>
+<option value="Fúngica">Fúngica</option>
+<option value="Metabólica/Nutricional">Metabólica/Nutricional</option>
+<option value="Tóxica">Tóxica</option>
+<option value="Autoinmune">Autoinmune</option>
+</select>
+
+<h3>Síntomas (Selecciona todos los que apliquen)</h3>
+<div class="checkbox-group">
+<label><input type="checkbox" name="sintomas" value="Fiebre"> Fiebre</label>
+<label><input type="checkbox" name="sintomas" value="Tos/Estornudos"> Tos/Estornudos</label>
+<label><input type="checkbox" name="sintomas" value="Diarrea"> Diarrea</label>
+<label><input type="checkbox" name="sintomas" value="Vómito"> Vómito</label>
+<label><input type="checkbox" name="sintomas" value="Letargo/Debilidad"> Letargo/Debilidad</label>
+<label><input type="checkbox" name="sintomas" value="Anorexia (Falta de Apetito)"> Anorexia (Falta de Apetito)</label>
+<label><input type="checkbox" name="sintomas" value="Lesiones Cutáneas"> Lesiones Cutáneas</label>
+<label><input type="checkbox" name="sintomas" value="Cojera"> Cojera</label>
+<label><input type="checkbox" name="sintomas" value="Dificultad Respiratoria"> Dificultad Respiratoria</label>
+<label><input type="checkbox" name="sintomas" value="Ictericia (Piel/Ojos Amarillos)"> Ictericia (Piel/Ojos Amarillos)</label>
+<label><input type="checkbox" name="sintomas" value="Hemorragia"> Hemorragia</label>
+</div>
+
+<h3>Duración Estimada</h3>
+<label>Duración:</label>
+<select id="duracion">
+<option value="">Seleccionar...</option>
+<option value="Aguda (Menos de 7 días)">Aguda (Menos de 7 días)</option>
+<option value="Subaguda (7 a 14 días)">Subaguda (7 a 14 días)</option>
+<option value="Crónica (Más de 14 días)">Crónica (Más de 14 días)</option>
+<option value="Peraguda (Horas/Muerte Rápida)">Peraguda (Horas/Muerte Rápida)</option>
+</select>
+
+<h3>Tratamientos Recomendados (Selecciona todos los que apliquen)</h3>
+<div id="tratamientosGroup" class="checkbox-group">
+<label><input type="checkbox" name="tratamientos" value="Antibiótico"> Antibiótico</label>
+<label><input type="checkbox" name="tratamientos" value="Antiparasitario"> Antiparasitario</label>
+<label><input type="checkbox" name="tratamientos" value="Antiinflamatorio (AINE)"> Antiinflamatorio (AINE)</label>
+<label><input type="checkbox" name="tratamientos" value="Fluidoterapia"> Fluidoterapia</label>
+<label><input type="checkbox" name="tratamientos" value="Soporte Nutricional"> Soporte Nutricional</label>
+<label><input type="checkbox" name="tratamientos" value="Cirugía/Drenaje"> Cirugía/Drenaje</label>
+<label><input type="checkbox" name="tratamientos" value="Aislamiento"> Aislamiento</label>
+<label><input type="checkbox" name="tratamientos" value="Vacunación (Preventiva)"> Vacunación (Preventiva)</label>
+<label><input type="checkbox" name="tratamientos" value="Terapia de Reemplazo (ej. Hormonal)"> Terapia de Reemplazo (ej. Hormonal)</label>
+</div>
+
+<h3>Nivel de Riesgo</h3>
+<label>Riesgo:</label>
+<select id="riesgo">
+<option value="">Seleccionar...</option>
+<option value="Nulo/Mínimo">Nulo/Mínimo</option>
+<option value="Leve">Leve</option>
+<option value="Moderado">Moderado</option>
+<option value="Alto">Alto</option>
+<option value="Crítico/Mortal">Crítico/Mortal</option>
+</select>
+
+<h3>Modo de Transmisión (Selecciona todos los que apliquen)</h3>
+<div class="checkbox-group">
+<label><input type="checkbox" name="transmision" value="Contacto Directo"> Contacto Directo</label>
+<label><input type="checkbox" name="transmision" value="Fómites (Objetos contaminados)"> Fómites (Objetos contaminados)</label>
+<label><input type="checkbox" name="transmision" value="Aerosoles/Vía Aérea"> Aerosoles/Vía Aérea</label>
+<label><input type="checkbox" name="transmision" value="Vía Oral (Alimento/Agua contaminada)"> Vía Oral (Alimento/Agua contaminada)</label>
+<label><input type="checkbox" name="transmision" value="Vectorial (Insectos/Garrapatas)"> Vectorial (Insectos/Garrapatas)</label>
+<label><input type="checkbox" name="transmision" value="Vertical (Madre a cría)"> Vertical (Madre a cría)</label>
+<label><input type="checkbox" name="transmision" value="Zoonótica (Transmisible a humanos)"> Zoonótica (Transmisible a humanos)</label>
+</div>
+
+<div class="botones">
+<button id="btnGuardarEnfermedad">Guardar</button>
+<button id="btnCerrarModal">Cancelar</button>
+</div>
+</div>
+</div>
+
+<div id="modalVisualizarEnfermedad" class="modal">
+<div class="modal-contenido visualizar">
+<h2>Información del Reporte Médico</h2>
+<div id="contenidoEnfermedad"></div>
+<div class="botones">
+<button id="btnCerrarVisualizar">Cerrar</button>
+</div>
+</div>
+</div>
+
+<script src="../js/sidebar.js" defer></script>
+<script src="../js/enfermedad.js" defer></script>
+<script src="../js/navegacion.js" defer></script>
+</body>
+</html>
